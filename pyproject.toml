@@ -10,7 +10,8 @@ dependencies = [
 ]
 
 [project.scripts]
-url-keeper = "url_keeper:main"
+url-keeper = "url_keeper.ui.app:main"   # opens the GUI (native window)
+urlkeeper  = "url_keeper.cli:main"      # command-line companion
 
 [build-system]
 requires = ["uv_build>=0.13.6,<0.14.0"]
