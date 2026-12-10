@@ -1,7 +1,7 @@
 [project]
 name = "url-keeper"
 version = "0.1.0"
-description = "Add your description here"
+description = "Save and organize URLs by topic: a macOS desktop app and CLI"
 readme = "README.md"
 requires-python = ">=3.15"
 dependencies = [
